@@ -15,8 +15,8 @@ public class CoffeeService {
     private final AtomicLong nextId = new AtomicLong();
 
     public CoffeeService(){
-        coffees.add(new Coffee(nextId.incrementAndGet(),"Espresso",55));
-        coffees.add(new Coffee(nextId.incrementAndGet(),"Latte",65));
+        coffees.add(new Coffee(nextId.incrementAndGet(),"Espresso",45));
+        coffees.add(new Coffee(nextId.incrementAndGet(),"Latte",55));
     }
 
     public List<Coffee> findAll(){
